@@ -1,6 +1,6 @@
 
 # TravelAgent
-[TravelAgent](https://www.arielnoyman.com/travelAgent/) simulates human-like behaviors and experiences in diverse built environments. This repository hosts the code and the website for the TravelAgent.
+[TravelAgent](https://relno.github.io/travelAgent/) simulates human-like behaviors and experiences in diverse built environments. This repository hosts the code and the website for the TravelAgent.
 
 ![schema](static/figs/ta-scheme.png)
 
